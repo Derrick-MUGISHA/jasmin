@@ -14,6 +14,8 @@ from jasmin.protocols.http.endpoints.balance import Balance
 from jasmin.protocols.http.endpoints.metrics import Metrics
 from jasmin.protocols.http.stats import HttpAPIStatsCollector
 
+import utils.transport
+import utils.session
 LOG_CATEGORY = "jasmin-http-api"
 
 # @TODO make it configurable
